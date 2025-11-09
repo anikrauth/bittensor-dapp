@@ -1,0 +1,18 @@
+{
+  "version": 0,
+  "descriptorPath": ".papi/descriptors",
+  "entries": {
+    "dot": {
+      "chain": "polkadot",
+      "metadata": ".papi/metadata/dot.scale",
+      "genesis": "0x91b171bb158e2d3848fa23a9f1c25182fb8e20313b2c1eb49219da7a70ce90c3",
+      "codeHash": "0xa4d527cb0db4146686eeffb216b562fe68440185d5067e6177d1681ff7bb3043"
+    },
+    "bittensor": {
+      "wsUrl": "wss://entrypoint-finney.opentensor.ai:443",
+      "metadata": ".papi/metadata/bittensor.scale",
+      "genesis": "0x2f0555cc76fc2840a25a6ea3b9637146806f1f44b090c175ffde2a7e5ab36c03",
+      "codeHash": "0x3b3a8e9af9beb1b1d5ee7b0b909443524e0e37848aed97112d82f6b424afdd00"
+    }
+  }
+}
